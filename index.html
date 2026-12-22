@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NowCue: ADHD Focus &amp; Tasks — Wear OS &amp; Android Visual Organizer</title>
+  <meta name="description" content="Visual ADHD agenda, 1-task cue and live countdown on your Wear OS smartwatch and Android phone. Join the Mobile and Wear OS Beta tests." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="NowCue: ADHD Focus &amp; Tasks — Wear OS &amp; Android Visual Organizer" />
+  <meta property="og:description" content="Visual ADHD agenda, 1-task cue and live countdown on your Wear OS smartwatch and Android phone. Join the Mobile and Wear OS Beta tests." />
+  <meta property="og:image" content="./assets/nowcue_feature_graphic_1024x500.png" />
+  <link rel="icon" type="image/png" href="./assets/nowcue_icon_512x512.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header-inner">
+      <a href="./index.html" class="brand-wordmark">NowCue</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#canvases" aria-current="page">
+          <span data-lang="en">Watch Canvases</span>
+          <span data-lang="pt">Telas no Relógio</span>
+        </a>
+        <a href="#companion">
+          <span data-lang="en">Phone App</span>
+          <span data-lang="pt">App Mobile</span>
+        </a>
+        <a href="#beta">
+          <span data-lang="en">Beta Testing</span>
+          <span data-lang="pt">Teste Beta</span>
+        </a>
+        <a href="./privacy.html">
+          <span data-lang="en">Privacy &amp; About</span>
+          <span data-lang="pt">Privacidade e Sobre</span>
+        </a>
+      </nav>
+      <a href="#beta" class="btn-primary">
+        <span data-lang="en">Join Beta</span>
+        <span data-lang="pt">Testar Beta</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <div class="container lang-toolbar">
+      <div class="meta-line">
+        <span>Android &amp; Wear OS 4 / 5</span>
+        <span aria-hidden="true">·</span>
+        <span>Laskosky Studio</span>
+        <span aria-hidden="true">·</span>
+        <span class="mono">br.com.laskosky.chronowear.sync</span>
+      </div>
+      <div class="lang-segmented" role="group" aria-label="Language selector">
+        <button type="button" class="lang-btn active" data-set-lang="en" aria-pressed="true">English</button>
+        <button type="button" class="lang-btn" data-set-lang="pt" aria-pressed="false">Português</button>
+      </div>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-identity">
+            <img
+              src="./assets/nowcue_icon_512x512.png"
+              alt="NowCue app icon"
+              class="hero-icon"
+              referrerpolicy="no-referrer"
+            />
+            <div class="hero-kicker">
+              <div data-lang="en">NowCue: ADHD Focus &amp; Tasks · Wrist-first visual structure</div>
+              <div data-lang="pt">NowCue: Foco TDAH &amp; Tarefas · Estrutura visual no pulso</div>
+            </div>
+          </div>
+
+          <h1 data-lang="en">One clear visual cue on your wrist, right when it matters.</h1>
+          <h1 data-lang="pt">Um sinal visual claro no seu pulso, exatamente na hora certa.</h1>
+
+          <p class="hero-lead" data-lang="en">
+            NowCue helps busy and ADHD-friendly minds fight time blindness and task switching. Sync your Android Calendar, Google Tasks, Weather, Daylight curve, Health Connect sleep and watch battery into glanceable Wear OS watch face complications and swipeable watch blocks.
+          </p>
+          <p class="hero-lead" data-lang="pt">
+            O NowCue ajuda rotinas corridas e mentes com TDAH a vencer a cegueira temporal e a sobrecarga de listas. Sincronize Agenda Android, Google Tarefas, Clima, Ciclo Solar, Sono do Health Connect e Bateria direto em complications e blocos visuais no Wear OS.
+          </p>
+
+          <div class="hero-actions">
+            <a href="https://play.google.com/apps/testing/br.com.laskosky.chronowear.sync" target="_blank" rel="noopener noreferrer" class="btn-primary">
+              <span data-lang="en">Mobile Beta (Android)</span>
+              <span data-lang="pt">Teste Beta Mobile</span>
+            </a>
+            <a href="https://play.google.com/apps/testing/br.com.laskosky.chronowear.watchface.v130" target="_blank" rel="noopener noreferrer" class="btn-secondary">
+              <span data-lang="en">Wear OS &amp; Watch Face Beta</span>
+              <span data-lang="pt">Teste Beta Wear OS</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="./assets/nowcue_feature_graphic_1024x500.png"
+            alt="NowCue feature graphic showcasing Wear OS watch face and single-task cue"
+            referrerpolicy="no-referrer"
+          />
+          <div class="hero-media-caption">
+            <span data-lang="en">Live Wear OS Watch Face &amp; Companion Sync</span>
+            <span data-lang="pt">Watch Face Wear OS &amp; Sincronização com Celular</span>
+            <span class="mono">Wear OS · Android 13–15</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Quantitative Facts -->
+    <section class="container facts-strip" aria-label="Technical highlights">
+      <div>
+        <div class="fact-label" data-lang="en">Offline Watch Horizon</div>
+        <div class="fact-label" data-lang="pt">Cache Autônomo no Relógio</div>
+        <div class="fact-value mono">2–7 days</div>
+      </div>
+      <div>
+        <div class="fact-label" data-lang="en">Visual Context Canvases</div>
+        <div class="fact-label" data-lang="pt">Blocos Visuais Inteligentes</div>
+        <div class="fact-value mono">7 modes</div>
+      </div>
+      <div>
+        <div class="fact-label" data-lang="en">Focus Progress Window</div>
+        <div class="fact-label" data-lang="pt">Janela de Contagem Visual</div>
+        <div class="fact-value mono">60 / 120 min</div>
+      </div>
+      <div>
+        <div class="fact-label" data-lang="en">Cloud Account Required</div>
+        <div class="fact-label" data-lang="pt">Conta em Servidor Próprio</div>
+        <div class="fact-value" data-lang="en">None (On-device)</div>
+        <div class="fact-value" data-lang="pt">Nenhuma (Local)</div>
+      </div>
+    </section>
+
+    <!-- Real Watch Face Screenshots Gallery -->
+    <section id="canvases" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-lang="en">Real Wear OS watch captures across every context</h2>
+          <h2 data-lang="pt">Capturas reais no Wear OS em cada contexto do dia</h2>
+          <p data-lang="en">Every canvas renders natively on your smartwatch with signature-based updates to protect battery life — switching automatically or with a single tap.</p>
+          <p data-lang="pt">Cada Canvas é renderizado nativamente no relógio com atualização apenas quando o estado muda para economizar bateria — alternando no modo automático ou com um toque.</p>
+        </div>
+
+        <div class="watch-gallery-grid">
+          <article class="watch-shot-card">
+            <img
+              src="./assets/watch_agenda.jpg"
+              alt="Wear OS screenshot showing upcoming Agenda event and live countdown"
+              class="watch-shot-img"
+              referrerpolicy="no-referrer"
+            />
+            <div>
+              <h3 data-lang="en">Agenda &amp; Countdown</h3>
+              <h3 data-lang="pt">Agenda &amp; Contagem</h3>
+              <p data-lang="en">Next events, start time, remaining duration and live approach progress bar.</p>
+              <p data-lang="pt">Próximos compromissos, horário de início, tempo restante e barra de aproximação.</p>
+            </div>
+          </article>
+
+          <article class="watch-shot-card">
+            <img
+              src="./assets/watch_tasks.jpg"
+              alt="Wear OS screenshot showing Google Tasks checklist canvas"
+              class="watch-shot-img"
+              referrerpolicy="no-referrer"
+            />
+            <div>
+              <h3 data-lang="en">Google Tasks</h3>
+              <h3 data-lang="pt">Tarefas do Dia</h3>
+              <p data-lang="en">Today and Tomorrow priorities synced cleanly without list overwhelm.</p>
+              <p data-lang="pt">Prioridades de Hoje e Amanhã sincronizadas sem poluição visual.</p>
+            </div>
+          </article>
+
+          <article class="watch-shot-card">
+            <img
+              src="./assets/watch_weather.jpg"
+              alt="Wear OS screenshot showing Weather forecast curve and lower Task pill"
+              class="watch-shot-img"
+              referrerpolicy="no-referrer"
+            />
+            <div>
+              <h3 data-lang="en">Weather &amp; Task Pill</h3>
+              <h3 data-lang="pt">Clima &amp; Cartucho de Tarefas</h3>
+              <p data-lang="en">Hourly temperature curve, rain probability and single-task lower pill.</p>
+              <p data-lang="pt">Curva de temperatura por hora, chance de chuva e cartucho inferior de tarefa única.</p>
+            </div>
+          </article>
+
+          <article class="watch-shot-card">
+            <img
+              src="./assets/watch_solar.png"
+              alt="Wear OS screenshot showing full 24h Solar daylight curve and weather pill"
+              class="watch-shot-img"
+              referrerpolicy="no-referrer"
+            />
+            <div>
+              <h3 data-lang="en">Daylight &amp; Solar Arc</h3>
+              <h3 data-lang="pt">Ciclo Solar 24h</h3>
+              <p data-lang="en">Sunrise, sunset and full solar elevation curve for natural time awareness.</p>
+              <p data-lang="pt">Nascer e pôr do sol com curva solar completa para noção visual da passagem do dia.</p>
+            </div>
+          </article>
+
+          <article class="watch-shot-card">
+            <img
+              src="./assets/watch_sleep.jpg"
+              alt="Wear OS screenshot showing Sleep duration, score and stages via Health Connect"
+              class="watch-shot-img"
+              referrerpolicy="no-referrer"
+            />
+            <div>
+              <h3 data-lang="en">Sleep Summary</h3>
+              <h3 data-lang="pt">Resumo de Sono</h3>
+              <p data-lang="en">Total duration, bedtime window and Awake, REM, Light and Deep stages via Health Connect.</p>
+              <p data-lang="pt">Duração, horário e estágios Acordado, REM, Leve e Profundo via Health Connect.</p>
+            </div>
+          </article>
+
+          <article class="watch-shot-card">
+            <img
+              src="./assets/watch_battery.jpg"
+              alt="Wear OS screenshot showing Watch Battery discharge curve and estimated autonomy"
+              class="watch-shot-img"
+              referrerpolicy="no-referrer"
+            />
+            <div>
+              <h3 data-lang="en">Watch Battery Curve</h3>
+              <h3 data-lang="pt">Consumo de Bateria</h3>
+              <p data-lang="en">Real-time hourly battery discharge curve, drain rate per hour and remaining autonomy.</p>
+              <p data-lang="pt">Curva horária de consumo real, taxa de descarga por hora e autonomia estimada.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Real Phone Companion Screenshots -->
+    <section id="companion" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-lang="en">Control everything effortlessly from your Android phone</h2>
+          <h2 data-lang="pt">Controle tudo com clareza pelo app companheiro no Android</h2>
+          <p data-lang="en">Real screenshots of the Android companion app paired with Galaxy Watch — mirror your active watch canvas, connect Google Tasks and fine-tune automatic triggers.</p>
+          <p data-lang="pt">Telas reais do aplicativo Android pareado com o relógio — visualize o mostrador ao vivo, conecte o Google Tarefas e ajuste todos os gatilhos automáticos.</p>
+        </div>
+
+        <div class="phone-showcase-grid">
+          <article class="phone-shot-card">
+            <div class="phone-bezel">
+              <img
+                src="./assets/phone_home.jpg"
+                alt="Android companion app home screen mirroring watch face and connection status"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <div class="phone-shot-copy">
+              <div class="card-index">01. Live Companion Dashboard</div>
+              <h3 data-lang="en">1:1 watch mirror &amp; sync status</h3>
+              <h3 data-lang="pt">Espelho 1:1 do relógio e status ao vivo</h3>
+              <p data-lang="en">See exactly which canvas your watch is showing right now, verify Bluetooth and Wear app handshake, and sign in to Google Tasks in one tap.</p>
+              <p data-lang="pt">Veja exatamente qual Canvas está ativo no relógio no momento, confirme Bluetooth e instalação no Wear OS e conecte o Google Tarefas em um toque.</p>
+              <ul class="phone-shot-list">
+                <li data-lang="en">Live preview synced with Wear OS</li>
+                <li data-lang="pt">Pré-visualização sincronizada com o Wear OS</li>
+                <li data-lang="en">Instant Google Tasks authorization</li>
+                <li data-lang="pt">Conexão direta com Google Tarefas</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="phone-shot-card">
+            <div class="phone-bezel">
+              <img
+                src="./assets/phone_settings.jpg"
+                alt="Android companion app settings screen showing Canvas Mode, Auto Triggers, Notifications, Calendar, Weather and Health"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <div class="phone-shot-copy">
+              <div class="card-index">02. Modular Configuration Hub</div>
+              <h3 data-lang="en">Every trigger &amp; rule organized cleanly</h3>
+              <h3 data-lang="pt">Todos os gatilhos organizados por categoria</h3>
+              <p data-lang="en">Tailor automatic canvas switching, watch vibration alerts before events, calendar selection, unified weather/sun location and battery-saving sync tiers.</p>
+              <p data-lang="pt">Personalize a troca automática de Canvas, avisos vibratórios antes dos compromissos, seleção de agendas, localização de clima/sol e economia de bateria.</p>
+              <ul class="phone-shot-list">
+                <li data-lang="en">Automatic Canvas Mode &amp; custom triggers</li>
+                <li data-lang="pt">Modo Automático e gatilhos personalizados</li>
+                <li data-lang="en">2-Tier real-time sync &amp; sleep/battery settings</li>
+                <li data-lang="pt">Sincronização em 2 níveis, sono e bateria</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Capabilities -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-lang="en">Built to reduce cognitive friction across phone and watch</h2>
+          <h2 data-lang="pt">Projetado para reduzir a sobrecarga mental entre celular e relógio</h2>
+          <p data-lang="en">Instead of burying your schedule inside dense notification drawers, NowCue turns abstract clock time into calm visual progress right where you glance.</p>
+          <p data-lang="pt">Em vez de esconder seus compromissos em listas longas e notificações repetitivas, o NowCue transforma o tempo abstrato em progresso visual imediato.</p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card span-7">
+            <div>
+              <div class="card-index">01. Time-Blindness Visual Countdown</div>
+              <h3 data-lang="en">Live progress bar before every commitment</h3>
+              <h3 data-lang="pt">Barra de progresso ao vivo antes de cada compromisso</h3>
+              <p data-lang="en">
+                Configure a 1-hour or 2-hour approach window. As your next event gets closer, the complication progress bar fills smoothly and switches to minute-by-minute countdown in the final 15 minutes — even when Bluetooth is disconnected.
+              </p>
+              <p data-lang="pt">
+                Configure a janela de 1h ou 2h de antecedência. Conforme o compromisso se aproxima, a barra preenche progressivamente e entra em modo regressivo minuto a minuto nos 15 minutos finais — mesmo sem Bluetooth.
+              </p>
+            </div>
+          </article>
+
+          <article class="bento-card span-5">
+            <div>
+              <div class="card-index">02. One-Task Focus Cartucho</div>
+              <h3 data-lang="en">Google Tasks without list overwhelm</h3>
+              <h3 data-lang="pt">Google Tarefas sem sobrecarga de lista</h3>
+              <p data-lang="en">
+                Surfaces one priority task at a time for Today and Tomorrow inside the lower pill complication, keeping your next step obvious at a single glance.
+              </p>
+              <p data-lang="pt">
+                Destaca apenas uma tarefa prioritária por vez (Hoje e Amanhã) no cartucho inferior, mantendo claro qual é o próximo passo em um único olhar.
+              </p>
+            </div>
+          </article>
+
+          <article class="bento-card span-5">
+            <div>
+              <div class="card-index">03. Battery-First Architecture</div>
+              <h3 data-lang="en">Autonomous Room cache &amp; zero polling waste</h3>
+              <h3 data-lang="pt">Cache Room autônomo e economia real de bateria</h3>
+              <p data-lang="en">
+                Your phone syncs a 2 to 7 day horizon to the watch once, then updates complications only when state signatures change — protecting Wear OS battery life all day.
+              </p>
+              <p data-lang="pt">
+                O celular envia o horizonte de 2 a 7 dias para o relógio e as complications só redesenham quando o estado realmente muda, preservando a bateria do Wear OS.
+              </p>
+            </div>
+          </article>
+
+          <article class="bento-card span-7">
+            <div>
+              <div class="card-index">04. Native Watch Face Format (WFF) Companion</div>
+              <h3 data-lang="en">Pre-wired complications out of the box</h3>
+              <h3 data-lang="pt">Complications pré-configuradas por padrão</h3>
+              <p data-lang="en">
+                Our dedicated Wear OS 4 and 5 XML watch face binds the Main Context Canvas and Bottom Task/Weather Pill automatically so you start with a clean, legible dial immediately after installation.
+              </p>
+              <p data-lang="pt">
+                Nossa Watch Face nativa em Watch Face Format (Wear OS 4 e 5) já vincula automaticamente o Canvas Principal e o Cartucho Inferior para entregar a experiência pronta desde o primeiro uso.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beta Testing Links (Mobile + Wear OS) -->
+    <section id="beta" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 data-lang="en">Join the Closed Beta Program</h2>
+          <h2 data-lang="pt">Participe do Programa de Teste Beta</h2>
+          <p data-lang="en">Use the official Google Play opt-in links below to test both the Android + Wear OS sync app and the dedicated Watch Face.</p>
+          <p data-lang="pt">Use os links oficiais de teste do Google Play abaixo para instalar o app Mobile + Wear OS e a Watch Face dedicada.</p>
+        </div>
+
+        <div class="beta-grid">
+          <article class="beta-card">
+            <div>
+              <div class="card-index">Beta Track 01</div>
+              <h3 data-lang="en">Mobile Beta (Android Smartphone)</h3>
+              <h3 data-lang="pt">Teste Beta Mobile (Smartphone Android)</h3>
+              <div class="beta-meta mono">br.com.laskosky.chronowear.sync</div>
+              <p data-lang="en">
+                Includes the Android companion configuration app and the paired Wear OS app with live Complications and Canvas Carousel.
+              </p>
+              <p data-lang="pt">
+                Inclui o app companheiro no smartphone Android e o app Wear OS pareado com Complications ao vivo e carrossel de blocos.
+              </p>
+              <ol class="beta-steps">
+                <li data-lang="en">Tap the opt-in link below with your Google Play account.</li>
+                <li data-lang="pt">Acesse o link abaixo com sua conta do Google Play.</li>
+                <li data-lang="en">Select "Become a tester" and install NowCue from Google Play.</li>
+                <li data-lang="pt">Toque em "Participar dos testes" e instale o NowCue pela Play Store.</li>
+                <li data-lang="en">Keep the app installed for at least 14 days to support closed testing.</li>
+                <li data-lang="pt">Mantenha instalado por 14 dias para ajudar na validação do teste fechado.</li>
+              </ol>
+            </div>
+            <div>
+              <a href="https://play.google.com/apps/testing/br.com.laskosky.chronowear.sync" target="_blank" rel="noopener noreferrer" class="btn-primary" style="width: 100%;">
+                <span data-lang="en">Open Mobile Beta on Google Play</span>
+                <span data-lang="pt">Acessar Teste Beta Mobile</span>
+              </a>
+              <div class="beta-url-box mono">https://play.google.com/apps/testing/br.com.laskosky.chronowear.sync</div>
+            </div>
+          </article>
+
+          <article class="beta-card">
+            <div>
+              <div class="card-index">Beta Track 02</div>
+              <h3 data-lang="en">Wear OS Beta (Watch Face &amp; Wrist Experience)</h3>
+              <h3 data-lang="pt">Teste Beta Wear OS (Relógio &amp; Watch Face)</h3>
+              <div class="beta-meta mono">br.com.laskosky.chronowear.watchface.v130</div>
+              <p data-lang="en">
+                Installs the native Wear OS 4 / 5 Watch Face Format dial with pre-configured Main Canvas and Task/Weather Pill slots.
+              </p>
+              <p data-lang="pt">
+                Instala a Watch Face nativa em Watch Face Format (Wear OS 4 e 5) com os slots do Canvas Principal e Cartucho já configurados por padrão.
+              </p>
+              <ol class="beta-steps">
+                <li data-lang="en">Join the Wear OS test track using the link below.</li>
+                <li data-lang="pt">Entre na faixa de testes do Wear OS pelo link abaixo.</li>
+                <li data-lang="en">In Google Play, choose your paired Wear OS smartwatch as the target device.</li>
+                <li data-lang="pt">No Google Play, selecione seu relógio Wear OS como dispositivo de instalação.</li>
+                <li data-lang="en">Apply the watch face on your watch and pair with NowCue Mobile.</li>
+                <li data-lang="pt">Aplique a watch face no relógio e sincronize com o app NowCue no celular.</li>
+              </ol>
+            </div>
+            <div>
+              <a href="https://play.google.com/apps/testing/br.com.laskosky.chronowear.watchface.v130" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="width: 100%;">
+                <span data-lang="en">Open Wear OS Beta on Google Play</span>
+                <span data-lang="pt">Acessar Teste Beta Wear OS</span>
+              </a>
+              <div class="beta-url-box mono">https://play.google.com/apps/testing/br.com.laskosky.chronowear.watchface.v130</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>NowCue</strong> · Laskosky Studio · <a href="mailto:danilokosky@gmail.com" class="mono">danilokosky@gmail.com</a>
+      </div>
+      <div class="footer-links">
+        <a href="./index.html">
+          <span data-lang="en">App Details</span>
+          <span data-lang="pt">Detalhes do App</span>
+        </a>
+        <a href="https://play.google.com/apps/testing/br.com.laskosky.chronowear.sync" target="_blank" rel="noopener noreferrer">
+          <span data-lang="en">Mobile Beta</span>
+          <span data-lang="pt">Beta Mobile</span>
+        </a>
+        <a href="https://play.google.com/apps/testing/br.com.laskosky.chronowear.watchface.v130" target="_blank" rel="noopener noreferrer">
+          <span data-lang="en">Wear OS Beta</span>
+          <span data-lang="pt">Beta Wear OS</span>
+        </a>
+        <a href="./privacy.html">
+          <span data-lang="en">Privacy Policy &amp; About</span>
+          <span data-lang="pt">Política de Privacidade e Sobre</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  (function () {
+    function setLang(lang) {
+      var isPt = lang === 'pt';
+      document.documentElement.classList.toggle('lang-pt', isPt);
+      document.documentElement.lang = isPt ? 'pt-BR' : 'en';
+      document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
+        var active = btn.getAttribute('data-set-lang') === lang;
+        btn.classList.toggle('active', active);
+        btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+      try { localStorage.setItem('nowcue_site_lang', lang); } catch (e) {}
+    }
+    var saved = 'en';
+    try { saved = localStorage.getItem('nowcue_site_lang') || 'en'; } catch (e) {}
+    setLang(saved);
+    document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        setLang(btn.getAttribute('data-set-lang'));
+      });
+    });
+  })();
+</script>
+</body>
+</html>
