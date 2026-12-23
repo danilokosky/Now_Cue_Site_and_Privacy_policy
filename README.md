@@ -20,6 +20,7 @@ Standalone static website repository ready for **GitHub Pages** and **Google Pla
 - **Privacy Policy:** `https://danilokosky.github.io/Now_Cue_Site_and_Privacy_policy/privacy.html`
 
 ## Configured Links
-- **Mobile Beta:** https://play.google.com/apps/testing/br.com.laskosky.chronowear.sync
+- **Tester Opt-in (Web):** https://play.google.com/apps/testing/br.com.laskosky.chronowear.sync
+- **Google Play Store (Android):** https://play.google.com/store/apps/details?id=br.com.laskosky.chronowear.sync
 - **Wear OS Beta:** https://play.google.com/apps/testing/br.com.laskosky.chronowear.watchface.v130
 - **Contact:** danilokosky@gmail.com

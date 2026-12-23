@@ -525,12 +525,31 @@ button:focus-visible {
   margin-top: 6px;
 }
 
+.beta-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
 .beta-url-box {
   font-size: 0.8rem;
   color: var(--text-muted);
   word-break: break-all;
   padding-top: 12px;
+  margin-top: 14px;
   border-top: 1px solid var(--border-hairline);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.beta-url-box a {
+  color: var(--text-muted);
+  transition: color 160ms ease;
+}
+
+.beta-url-box a:hover {
+  color: var(--accent);
 }
 
 /* Privacy Policy & About Prose */

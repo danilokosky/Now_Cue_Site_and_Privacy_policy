@@ -42,6 +42,19 @@ test('styles.css preserves list-item and inline display for Portuguese toggle', 
   assert.match(css, /html\.lang-pt\s+strong\[data-lang="pt"\]/);
 });
 
+test('both Google Play tester links are present in index.html and privacy.html', () => {
+  const requiredUrls = [
+    'https://play.google.com/apps/testing/br.com.laskosky.chronowear.sync',
+    'https://play.google.com/store/apps/details?id=br.com.laskosky.chronowear.sync',
+  ];
+  for (const page of ['index.html', 'privacy.html']) {
+    const html = fs.readFileSync(path.join(__dirname, page), 'utf8');
+    for (const url of requiredUrls) {
+      assert.ok(html.includes(`href="${url}"`), `Missing href="${url}" in ${page}`);
+    }
+  }
+});
+
 test('express server serves public site routes and blocks private config files', async () => {
   const app = createApp();
   const server = await new Promise((resolve) => {
